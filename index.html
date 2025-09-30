@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Verdadero Servicio Social Estudiantil</title>
+  <style>
+    body {
+      font-family: "Courier New", sans-serif;
+      font-size: 15px;
+      margin: 0;
+      padding: 0;
+      background-color: #e6ccff; /* 👈 morado pastel */
+      color: #000000;
+      line-height: 1.6;
+    }
+    header {
+      background: url("img/header.jpg") no-repeat center center;
+      background-size: cover;
+      color: #000000;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+    header p {
+      font-size: 20px;   /* 👈 más grande */
+      font-weight: bold; /* 👈 en negrita */
+    }
+    nav {
+      background: #2c3e50;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #f1c40f;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .hero-img {
+      width: 100%;
+      max-width: 800px;
+      display: block;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+    h2 {
+      color: #2c3e50;
+    }
+    footer {
+      background: #3498db;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+    /* 🎠 Estilos del carrusel */
+    .carousel {
+      position: relative;
+      max-width: 600px;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+    .carousel img {
+      width: 100%;
+      display: none;
+    }
+    .carousel img.active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Verdadero Servicio Social Estudiantil</h1>
+    <p>Comprometidos con la comunidad y el bienestar social</p>
+  </header>
+
+  <nav>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#objetivos">Objetivos</a>
+    <a href="#actividades">Actividades</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+   <section id="nosotros">
+    <h2>Sobre Nosotros</h2>
+ <h2 style="font-size:14px;">
+  Razón Social : FUNDACION ALIANZA SANAY <br>
+  Sigla : FUNASAN <br>
+  Nit : 901932731-3 <br>
+  Domicilio: Tunja, Boyacá
+
+ </h2>
+    <p>
+      Somos un grupo de profesionales comprometidos en generar un impacto positivo desarrollando el talento de nuevas generaciones y contribuyendo
+      en nuestra comunidad a través de actividades de formación y retribución social.
+    </p>
+    <img class="hero-img" src="img/servicio.jpg" alt="Qué es el servicio social">
+  </section>
+
+  <section id="objetivos">
+    <h2>Objetivos</h2>
+    <p>
+      Desarrollar en el estudiante prestador del servicio social estudiantil una conciencia de liderazgo, solidaridad y compromiso, donde se convierta en un verdadero acto de reciprocidad para la sociedad.
+    </p>
+  </section>
+
+  <section id="actividades">
+    <h2>Actividades</h2>
+    <ul>
+      <li>Campañas de salud mental y bienestar.</li>
+      <li>Replicando conocimientos: en convivencia y cultura ciudadana, tecnología y habilidades sociales.</li>
+      <li>Ferias de libros y actividades culturales.</li>
+      <li>Voluntariado en proyectos comunitarios.</li>
+      <li>Universitario por un día.</li>
+    </ul>
+
+    <h3>Galería</h3>
+    <!-- 🎠 Carrusel -->
+    <div class="carousel">
+      <img src="img/logo.jpg" alt="logo" class="active">
+      <img src="img/salud_mental.jpg" alt="Campaña de salud mental">
+      <img src="img/actividad_libros.jpg" alt="Feria de libros con estudiantes">
+      <img src="img/ludoteca.jpg" alt="Ludoteca">
+      <img src="img/ludoteca2.jpg" alt="Ludoteca">
+      <img src="img/nosotros.jpg" alt="Equidad de género">
+      <img src="img/casa_fundador.jpg" alt="Museo casa del fundador">
+      <img src="img/bienvenida.jpg" alt="Plaza de mercado">
+      <img src="img/liderazgo.jpg" alt="Liderazgo estudiantil">
+      <img src="img/habilidades_sociales.jpg" alt="Habilidades sociales">
+      <img src="img/sentido_digital.jpg" alt="Sentido_digital">
+      <img src="img/redes.jpg" alt="redes sociales">
+      <img src="img/smental.jpg" alt="Salud mental">
+    </div>
+
+  </section>
+
+   <section id="contacto">
+    <h2>Contacto</h2>
+    <p>Puedes escribirnos al correo: <b>Tuserviciosocialestudiantil@gmail.com</b></p>
+    <p>TEL: <b>+57 3133395010</b></p>
+  </section>
+ 
+<section id="documentos">
+  <h2>Descargas</h2>
+  <p>Aquí puedes descargar la ficha de inscripción:</p>
+  <a href="docs/inscripción.pdf" download>
+    <button style="padding:10px 20px; background:#3498db; color:white; border:none; border-radius:5px; cursor:pointer;">
+      📥 Descargar Ficha
+    </button>
+  </a>
+
+</section>
+
+
+  <footer>
+     <p>&copy; 2025 Verdadero Servicio Social Estudiantil</p>
+  </footer>
+
+  <!-- 🎠 Script del carrusel -->
+  <script>
+    let index = 0;
+    const slides = document.querySelectorAll(".carousel img");
+
+    function showSlide() {
+      slides.forEach((img, i) => img.classList.toggle("active", i === index));
+      index = (index + 1) % slides.length;
+    }
+
+    setInterval(showSlide, 3000); // cambia cada 3 segundos
+  </script>
+</body>
+</html>
+
